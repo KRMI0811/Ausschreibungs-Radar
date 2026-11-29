@@ -870,21 +870,21 @@
   "c4a4de09-b387-4688-9189-1b8e496845c5": "513ac406-3f0e-4306-bf79-9719be9b6a88",
   "277798f3-73be-48e3-9696-e7df6c1473a1": "0fb6db8e-3eaa-4d1f-ae03-b983620e9fb0"
  },
- "simap_letzter_lauf": "2026-11-28T16:09:46+00:00",
+ "simap_letzter_lauf": "2026-11-29T16:14:09+00:00",
  "simap_letzte_statistik": {
   "treffer": 415,
-  "detailabrufe": 1,
+  "detailabrufe": 0,
   "relevant_vorfilter": 0,
   "frist_abgelaufen": 0
  },
  "seiten_hash": {},
- "letzter_lauf": "2026-11-28T16:09:51+00:00",
+ "letzter_lauf": "2026-11-29T16:14:14+00:00",
  "letzte_fehler": [
   "Innosuisse News und Calls: Schlüssel ungültig (401). Bitte LLM_API_KEY prüfen.",
   "Innosuisse Flagship Initiative: Seite geändert, ohne Sprachmodell keine Auswertung",
-  "Hasler Stiftung Förderprogramme: Seite liefert kaum Text (evtl. JavaScript nötig)",
+  "Hasler Stiftung Förderprogramme: 403 Client Error: Forbidden for url: https://haslerstiftung.ch/die-fordertatigkeit-der-hasler-stiftung/foerderprogramme/",
   "Gebert Rüf Stiftung Blog: Seite geändert, ohne Sprachmodell keine Auswertung",
-  "Hirschmann Stiftung: Seite liefert kaum Text (evtl. JavaScript nötig)"
+  "Hirschmann Stiftung: Seite geändert, ohne Sprachmodell keine Auswertung"
  ],
  "llm": {
   "modell": null,
