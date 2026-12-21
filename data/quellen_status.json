@@ -918,7 +918,7 @@
   "3bc826b9-382b-4705-9dd4-e391fb2ddf2c": "7c7d256b-eaa5-46ff-9036-d8f8ffc084b1",
   "88519e7b-f331-4b4a-8bf5-6657fce969fe": "cd808ee4-75f9-4306-98b8-20510146b44a",
   "bee24aa2-77f0-4652-922d-9a3f4c3c5bc7": "89b275cc-04de-4d6e-a182-3329242d4f9f",
-  "04156d1e-25c3-41de-94d3-7aa9c786d0ea": "b4ca5e7c-67cd-40a0-bef6-28fb19e9402f",
+  "04156d1e-25c3-41de-94d3-7aa9c786d0ea": "b609f2a1-a029-4655-8896-74ef568f6471",
   "ed2f6b29-d9bc-4ecf-b655-e7305b38ada1": "bcaccbdb-2be8-4234-8311-a0237916f859",
   "d535b330-2f97-479e-a26c-543f8665ed8a": "ab81ef5d-9f63-45fc-b691-3010969da121",
   "dc023316-58d0-45e1-be7d-c20c00fc4522": "997fad1d-38e9-42a2-ad1c-518aaab42eee",
@@ -1078,23 +1078,29 @@
   "524352a6-1399-442d-b894-e6ac0752a427": "56573cfd-836c-46c4-8528-c3e3719657c0",
   "f764545b-8785-4386-90e8-219d3ea7054f": "d4f514d4-df12-4a83-b0d4-998bf44d3bf0",
   "0d7fcea9-e80d-43ec-b39b-14d7761c7d9c": "3a8316ab-ef5a-4fa8-ac32-3dd639b362cf",
-  "ab204244-524a-4179-bd62-e9e90806df60": "0a0e7f81-97a7-4978-b63f-621df218cc41"
+  "ab204244-524a-4179-bd62-e9e90806df60": "0a0e7f81-97a7-4978-b63f-621df218cc41",
+  "8695c8e8-8df4-4724-a45d-e4feb0963f89": "0ffaf4f6-ad41-438c-8f83-e9f5b6aee3b4",
+  "46d6c1f5-7205-4a81-a77c-55cff4770f0c": "36ecf79e-0e32-4b4e-bbe3-15bb99e7894e",
+  "7563d4bd-3562-486c-8f43-3f9664319c36": "2df5c29e-a446-4ee3-b2e8-1632d7f0a31c",
+  "b81363bb-38b2-4962-aa0e-ff9c3bb68946": "16160e34-9edd-4c74-a9bc-0914d7ae3a9f",
+  "5724d32a-35c0-4efa-8060-b6af33c3ffcd": "db9478e5-2a62-4c9d-952b-794127a607cd",
+  "0a14dd21-3561-4912-83a5-3444814cf71f": "a83b54b4-8c0e-4945-8bb2-fe9948697e57"
  },
- "simap_letzter_lauf": "2026-12-20T13:16:04+00:00",
+ "simap_letzter_lauf": "2026-12-21T16:51:29+00:00",
  "simap_letzte_statistik": {
-  "treffer": 407,
-  "detailabrufe": 0,
+  "treffer": 404,
+  "detailabrufe": 7,
   "relevant_vorfilter": 0,
   "frist_abgelaufen": 0
  },
  "seiten_hash": {},
- "letzter_lauf": "2026-12-20T13:16:11+00:00",
+ "letzter_lauf": "2026-12-21T16:51:33+00:00",
  "letzte_fehler": [
   "Innosuisse News und Calls: Schlüssel ungültig (401). Bitte LLM_API_KEY prüfen.",
   "Innosuisse Flagship Initiative: Seite geändert, ohne Sprachmodell keine Auswertung",
-  "Hasler Stiftung Förderprogramme: 403 Client Error: Forbidden for url: https://haslerstiftung.ch/die-fordertatigkeit-der-hasler-stiftung/foerderprogramme/",
+  "Hasler Stiftung Förderprogramme: Seite liefert kaum Text (evtl. JavaScript nötig)",
   "Gebert Rüf Stiftung Blog: Seite geändert, ohne Sprachmodell keine Auswertung",
-  "Hirschmann Stiftung: Seite geändert, ohne Sprachmodell keine Auswertung"
+  "Hirschmann Stiftung: Seite liefert kaum Text (evtl. JavaScript nötig)"
  ],
  "llm": {
   "modell": null,
