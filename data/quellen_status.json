@@ -752,7 +752,7 @@
   "585e822f-9b65-455c-bea2-1a11174901b2": "353ce954-b924-4282-8b10-e88e2da0a1af",
   "91bc013f-9886-4e32-b287-b26e54c01129": "0850e60b-0e66-4b70-8854-26be75cc6dcc",
   "92225684-cfa4-43fb-8d00-5f5dd40a65a6": "c10d39e8-f0e7-4811-9308-67a8811cdd00",
-  "12f3aa79-f317-456e-bcf2-2ad44dbd6bb7": "980c44ff-3a6e-43a1-a761-5db1659c0cbe",
+  "12f3aa79-f317-456e-bcf2-2ad44dbd6bb7": "ebe1fc60-8252-409b-bdbc-4dcd340a3a82",
   "5f732b33-8ad6-420a-8dc0-d987fa4166ca": "2157d01c-7bb9-43be-9840-10f2ab00fda1",
   "cde19a8a-00fe-4f5c-a677-d950e2773723": "d03c2c11-630a-41a8-8715-7d0a6885abe4",
   "d55d3839-a8e0-4a63-9eb5-d4f26d3d1200": "45525d86-f9ef-46f5-beb7-cba6eb5c479b",
@@ -1059,7 +1059,7 @@
   "98d0abc0-f9c7-4acf-a81e-13a89a3e0945": "63474db6-d9b2-4079-8b2e-197dc9740b4d",
   "fa539cc1-f7a7-4f35-b837-a59722f7abbd": "18db2f59-5b12-452d-8c7d-a116fe2d78f7",
   "4f494e29-3351-4e30-a702-3e1d26f72ef7": "4ab73fcf-6dab-4677-8e3c-8254c708d8bd",
-  "a801ee0a-d9cd-4b28-a101-b936b0786c9c": "e2dd639b-94c8-41b3-88d8-3a767fa06f61",
+  "a801ee0a-d9cd-4b28-a101-b936b0786c9c": "b0061e41-b266-490d-af6d-ce111ed0cbc5",
   "24e98440-e4c1-4a8d-85d5-03215f2e05f5": "2ce2a838-8853-4ea3-b6f2-f6a98fafc938",
   "e7cabe4e-53a8-4380-abe0-fd2c59c7d035": "644de209-31c1-418b-a703-b35223304c94",
   "90c1a288-e6ca-4fbe-a641-d531f917cc63": "9c1a8cef-c51d-4769-b591-d60982ba4150",
@@ -1090,24 +1090,31 @@
   "01a07491-f92c-440d-a49d-816d0a2fb8d3": "5d4d1f83-1d40-49c9-86ba-e0df2bbe0a78",
   "a401d839-487a-45eb-94ee-2fde0b875fba": "8cbeae02-d182-4aef-80da-233b8c9b2da8",
   "eec44514-2dbd-432b-a292-c6e80eafd3e5": "10f41c05-dd67-4a4a-8efc-bfe4b188b12e",
-  "aa730a29-820d-450b-85e6-9a558f79c5f8": "33838a4a-27f7-4406-a100-0f28ec33f4cc"
+  "aa730a29-820d-450b-85e6-9a558f79c5f8": "33838a4a-27f7-4406-a100-0f28ec33f4cc",
+  "a20553c3-77eb-438d-bc6d-f7a1c21d14cf": "859217e2-66f4-4327-a9b3-bd789cfd60d8",
+  "4ab304db-6051-4c9f-b993-bb59dd8034d0": "d2653196-c411-4cb2-b5ed-2cca8ba60d3f",
+  "dabc09de-8a74-4dbf-a885-2ccca18aeef9": "71666bb4-d19e-4d5f-805c-2183fc874cc0",
+  "0585d03c-0610-44f4-8811-fbda6336eb21": "dfcb1332-6c32-4b0d-9034-19715d8ddc37",
+  "6c7d47ae-37b7-4ffe-ab6e-5807285562c9": "4c7e6a51-034e-4970-894c-e6d3b69ae40b",
+  "9d43a088-ad0c-48ec-807b-67e973309fd2": "14af28b7-8057-42e6-81b5-88f516bbca43",
+  "11d07785-98a4-413b-b269-7e959f2bfcc3": "4ecd7375-45ba-4f50-9de7-fd75f15c9f91"
  },
- "simap_letzter_lauf": "2026-12-22T14:59:22+00:00",
+ "simap_letzter_lauf": "2026-12-23T14:53:10+00:00",
  "simap_letzte_statistik": {
-  "treffer": 398,
-  "detailabrufe": 8,
+  "treffer": 401,
+  "detailabrufe": 9,
   "relevant_vorfilter": 1,
   "frist_abgelaufen": 0
  },
  "seiten_hash": {},
- "letzter_lauf": "2026-12-22T14:59:29+00:00",
+ "letzter_lauf": "2026-12-23T14:53:17+00:00",
  "letzte_fehler": [
   "Sprachmodell nicht verfügbar: Schlüssel ungültig (401). Bitte LLM_API_KEY prüfen. Treffer wurden nur nach Stichworten eingeordnet.",
   "Innosuisse News und Calls: Seite geändert, ohne Sprachmodell keine Auswertung",
   "Innosuisse Flagship Initiative: Seite geändert, ohne Sprachmodell keine Auswertung",
-  "Hasler Stiftung Förderprogramme: 403 Client Error: Forbidden for url: https://haslerstiftung.ch/die-fordertatigkeit-der-hasler-stiftung/foerderprogramme/",
+  "Hasler Stiftung Förderprogramme: Seite liefert kaum Text (evtl. JavaScript nötig)",
   "Gebert Rüf Stiftung Blog: Seite geändert, ohne Sprachmodell keine Auswertung",
-  "Hirschmann Stiftung: Seite geändert, ohne Sprachmodell keine Auswertung"
+  "Hirschmann Stiftung: Seite liefert kaum Text (evtl. JavaScript nötig)"
  ],
  "llm": {
   "modell": null,
