@@ -1097,20 +1097,20 @@
   "0585d03c-0610-44f4-8811-fbda6336eb21": "dfcb1332-6c32-4b0d-9034-19715d8ddc37",
   "6c7d47ae-37b7-4ffe-ab6e-5807285562c9": "4c7e6a51-034e-4970-894c-e6d3b69ae40b",
   "9d43a088-ad0c-48ec-807b-67e973309fd2": "14af28b7-8057-42e6-81b5-88f516bbca43",
-  "11d07785-98a4-413b-b269-7e959f2bfcc3": "4ecd7375-45ba-4f50-9de7-fd75f15c9f91"
+  "11d07785-98a4-413b-b269-7e959f2bfcc3": "4ecd7375-45ba-4f50-9de7-fd75f15c9f91",
+  "163f8b13-787c-4568-aa54-da8628ba4b0c": "974ad920-b283-4083-a703-d03b06b20dd3"
  },
- "simap_letzter_lauf": "2026-12-23T14:53:10+00:00",
+ "simap_letzter_lauf": "2026-12-24T14:50:34+00:00",
  "simap_letzte_statistik": {
   "treffer": 401,
-  "detailabrufe": 9,
-  "relevant_vorfilter": 1,
+  "detailabrufe": 1,
+  "relevant_vorfilter": 0,
   "frist_abgelaufen": 0
  },
  "seiten_hash": {},
- "letzter_lauf": "2026-12-23T14:53:17+00:00",
+ "letzter_lauf": "2026-12-24T14:50:41+00:00",
  "letzte_fehler": [
-  "Sprachmodell nicht verfügbar: Schlüssel ungültig (401). Bitte LLM_API_KEY prüfen. Treffer wurden nur nach Stichworten eingeordnet.",
-  "Innosuisse News und Calls: Seite geändert, ohne Sprachmodell keine Auswertung",
+  "Innosuisse News und Calls: Schlüssel ungültig (401). Bitte LLM_API_KEY prüfen.",
   "Innosuisse Flagship Initiative: Seite geändert, ohne Sprachmodell keine Auswertung",
   "Hasler Stiftung Förderprogramme: Seite liefert kaum Text (evtl. JavaScript nötig)",
   "Gebert Rüf Stiftung Blog: Seite geändert, ohne Sprachmodell keine Auswertung",
