@@ -1088,7 +1088,7 @@
   "645ae7d1-e93b-4a0b-9fd2-374f2581e442": "9eb481e8-9627-4f98-9831-ebe8db6aa120",
   "28b94097-093f-43b5-abd0-307f5f7e1c83": "bd81e5b0-bf6a-44f7-b333-c35bbe728079",
   "01a07491-f92c-440d-a49d-816d0a2fb8d3": "5d4d1f83-1d40-49c9-86ba-e0df2bbe0a78",
-  "a401d839-487a-45eb-94ee-2fde0b875fba": "8cbeae02-d182-4aef-80da-233b8c9b2da8",
+  "a401d839-487a-45eb-94ee-2fde0b875fba": "8ef88da2-9727-466f-8a21-d42d8c745849",
   "eec44514-2dbd-432b-a292-c6e80eafd3e5": "10f41c05-dd67-4a4a-8efc-bfe4b188b12e",
   "aa730a29-820d-450b-85e6-9a558f79c5f8": "33838a4a-27f7-4406-a100-0f28ec33f4cc",
   "a20553c3-77eb-438d-bc6d-f7a1c21d14cf": "859217e2-66f4-4327-a9b3-bd789cfd60d8",
@@ -1098,23 +1098,24 @@
   "6c7d47ae-37b7-4ffe-ab6e-5807285562c9": "4c7e6a51-034e-4970-894c-e6d3b69ae40b",
   "9d43a088-ad0c-48ec-807b-67e973309fd2": "14af28b7-8057-42e6-81b5-88f516bbca43",
   "11d07785-98a4-413b-b269-7e959f2bfcc3": "4ecd7375-45ba-4f50-9de7-fd75f15c9f91",
-  "163f8b13-787c-4568-aa54-da8628ba4b0c": "974ad920-b283-4083-a703-d03b06b20dd3"
+  "163f8b13-787c-4568-aa54-da8628ba4b0c": "974ad920-b283-4083-a703-d03b06b20dd3",
+  "8a5738ed-d028-4e81-b84d-4cd43be16b03": "e4b694ae-627a-4764-854d-9dddf42ba1ba"
  },
- "simap_letzter_lauf": "2026-12-24T14:50:34+00:00",
+ "simap_letzter_lauf": "2026-12-25T14:45:27+00:00",
  "simap_letzte_statistik": {
-  "treffer": 401,
-  "detailabrufe": 1,
+  "treffer": 400,
+  "detailabrufe": 2,
   "relevant_vorfilter": 0,
   "frist_abgelaufen": 0
  },
  "seiten_hash": {},
- "letzter_lauf": "2026-12-24T14:50:41+00:00",
+ "letzter_lauf": "2026-12-25T14:45:32+00:00",
  "letzte_fehler": [
   "Innosuisse News und Calls: Schlüssel ungültig (401). Bitte LLM_API_KEY prüfen.",
   "Innosuisse Flagship Initiative: Seite geändert, ohne Sprachmodell keine Auswertung",
-  "Hasler Stiftung Förderprogramme: Seite liefert kaum Text (evtl. JavaScript nötig)",
+  "Hasler Stiftung Förderprogramme: 403 Client Error: Forbidden for url: https://haslerstiftung.ch/die-fordertatigkeit-der-hasler-stiftung/foerderprogramme/",
   "Gebert Rüf Stiftung Blog: Seite geändert, ohne Sprachmodell keine Auswertung",
-  "Hirschmann Stiftung: Seite liefert kaum Text (evtl. JavaScript nötig)"
+  "Hirschmann Stiftung: Seite geändert, ohne Sprachmodell keine Auswertung"
  ],
  "llm": {
   "modell": null,
