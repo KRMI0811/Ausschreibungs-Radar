@@ -1101,15 +1101,15 @@
   "163f8b13-787c-4568-aa54-da8628ba4b0c": "974ad920-b283-4083-a703-d03b06b20dd3",
   "8a5738ed-d028-4e81-b84d-4cd43be16b03": "e4b694ae-627a-4764-854d-9dddf42ba1ba"
  },
- "simap_letzter_lauf": "2026-12-25T14:45:27+00:00",
+ "simap_letzter_lauf": "2026-12-26T14:09:04+00:00",
  "simap_letzte_statistik": {
-  "treffer": 400,
-  "detailabrufe": 2,
+  "treffer": 399,
+  "detailabrufe": 0,
   "relevant_vorfilter": 0,
   "frist_abgelaufen": 0
  },
  "seiten_hash": {},
- "letzter_lauf": "2026-12-25T14:45:32+00:00",
+ "letzter_lauf": "2026-12-26T14:09:12+00:00",
  "letzte_fehler": [
   "Innosuisse News und Calls: Schlüssel ungültig (401). Bitte LLM_API_KEY prüfen.",
   "Innosuisse Flagship Initiative: Seite geändert, ohne Sprachmodell keine Auswertung",
